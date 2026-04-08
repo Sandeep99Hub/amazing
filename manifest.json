@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Aesthetic Zen Tab",
+  "version": "1.0",
+  "description": "Transforms your new tab into an amazing, minimalist workspace.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Zen Tab"
+  }
+}
